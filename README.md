@@ -40,6 +40,7 @@ It is built using:
 - User can download detected result
 
 ---
+<img width="1440" height="900" alt="Screenshot 2025-11-23 at 9 12 12 PM" src="https://github.com/user-attachments/assets/52d83605-aa88-4edf-9aa7-8f51deb85c3d" />
 
 ## ✅ **2.2 Batch Image Processing**
 - Upload multiple images at once
@@ -54,6 +55,7 @@ It is built using:
   - Average trees per image
 
 ---
+<img width="1440" height="900" alt="Screenshot 2025-11-23 at 9 14 21 PM" src="https://github.com/user-attachments/assets/87d038d6-d933-4e33-8688-04f15696f7aa" />
 
 ## ✅ **2.3 Video Processing**
 - Upload any video (.mp4, .avi, .mov)
@@ -66,6 +68,7 @@ It is built using:
   - Maximum trees found in any frame
 
 ---
+<img width="1440" height="900" alt="Screenshot 2025-11-23 at 9 14 33 PM" src="https://github.com/user-attachments/assets/c10b7356-7eb2-431f-be59-6086644b48e3" />
 
 ## ✅ **2.4 Detection Analytics Dashboard**
 The application automatically stores detection data such as:
